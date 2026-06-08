@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@theme {
+	--color-ghost: #f4f3f6;
+	--color-rich-black: #0a090c;
+	--color-brand-slate: #45425a;
+	--color-olive-gray: #575c55;
+	--color-olive-700: #6c7d47;
+	--color-olive-500: #96a13a;
+	--color-olive-300: #acc12f;
+}
